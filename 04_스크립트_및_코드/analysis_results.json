@@ -1,0 +1,134 @@
+{
+  "online_sales_advanced_clean.xlsx": {
+    "columns": [
+      "고객ID",
+      "주문일자",
+      "상품카테고리",
+      "구매금액",
+      "방문경로",
+      "재구매여부",
+      "지역"
+    ],
+    "dtypes": {
+      "고객ID": "object",
+      "주문일자": "datetime64[ns]",
+      "상품카테고리": "object",
+      "구매금액": "int64",
+      "방문경로": "object",
+      "재구매여부": "object",
+      "지역": "object"
+    },
+    "shape": [
+      8000,
+      7
+    ],
+    "samples": [
+      {
+        "고객ID": "CUST000001",
+        "주문일자": "2023-12-28T14:38:00",
+        "상품카테고리": "스포츠",
+        "구매금액": 948601,
+        "방문경로": "Facebook",
+        "재구매여부": "N",
+        "지역": "경기도"
+      },
+      {
+        "고객ID": "CUST000002",
+        "주문일자": "2024-11-16T07:26:00",
+        "상품카테고리": "식품",
+        "구매금액": 406308,
+        "방문경로": "Email",
+        "재구매여부": "N",
+        "지역": "경기도"
+      },
+      {
+        "고객ID": "CUST000003",
+        "주문일자": "2024-03-24T00:02:00",
+        "상품카테고리": "도서",
+        "구매금액": 1111887,
+        "방문경로": "Google Ads",
+        "재구매여부": "N",
+        "지역": "강원도"
+      }
+    ],
+    "null_counts": {
+      "고객ID": 0,
+      "주문일자": 0,
+      "상품카테고리": 0,
+      "구매금액": 0,
+      "방문경로": 0,
+      "재구매여부": 0,
+      "지역": 0
+    },
+    "value_ranges": {
+      "구매금액": {
+        "min": 10037.0,
+        "max": 1499720.0,
+        "mean": 755537.269
+      }
+    }
+  },
+  "online_sales_advanced_unformatted.xlsx": {
+    "columns": [
+      "OrderTime",
+      "CustomerID",
+      "Product_Category",
+      "Location",
+      "Channel",
+      "Amount(₩)",
+      "ReBuy"
+    ],
+    "dtypes": {
+      "OrderTime": "object",
+      "CustomerID": "object",
+      "Product_Category": "object",
+      "Location": "object",
+      "Channel": "object",
+      "Amount(₩)": "object",
+      "ReBuy": "object"
+    },
+    "shape": [
+      8000,
+      7
+    ],
+    "samples": [
+      {
+        "OrderTime": "2023-12-28 14:38:00",
+        "CustomerID": "CUST000001",
+        "Product_Category": "스포츠",
+        "Location": " 경기도 ",
+        "Channel": "facebook",
+        "Amount(₩)": "948601",
+        "ReBuy": "N"
+      },
+      {
+        "OrderTime": "2024-11-16 07:26:00",
+        "CustomerID": "CUST000002",
+        "Product_Category": "Food",
+        "Location": " 경기도 ",
+        "Channel": "EMAIL",
+        "Amount(₩)": "406308",
+        "ReBuy": "N"
+      },
+      {
+        "OrderTime": "24/03/2024 00:02",
+        "CustomerID": "CUST000003",
+        "Product_Category": "도서",
+        "Location": "강원도",
+        "Channel": "google_ads",
+        "Amount(₩)": "1111887",
+        "ReBuy": "N"
+      }
+    ],
+    "null_counts": {
+      "OrderTime": 0,
+      "CustomerID": 0,
+      "Product_Category": 0,
+      "Location": 0,
+      "Channel": 0,
+      "Amount(₩)": 0,
+      "ReBuy": 0
+    },
+    "value_ranges": {}
+  }
+}
